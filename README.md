@@ -1,42 +1,41 @@
-<!-- Header -->
-
-
 <p align="center">
-  <img width="100px" src="https://raw.githubusercontent.com/codeparce/code-parce-res/refs/heads/main/logo/logocodeparce.svg" align="center" alt="Tu Logo" />
-  <h2 align="center">¡Hola! Soy Jhoan Dorado</h2>
+  <img src="assets/banner.png" alt="CodeParce banner" width="100%" />
 </p>
 
-<!-- About Me Section -->
 
-## ¿I am? 
- <a href="https://i-am-1d8543.gitlab.io/" target="_blank" style="text-decoration: none; color: #0A66C2; display: flex; align-items: center;">
-   Soy un autista... 
-  </a> de la música, la creatividad y la tecnología. Mi pasión por el arte me ha inspirado a crear proyectos únicos y distinguidos. 
-  
-**Ingeniero en sistemas**, destacando en el desarrollo de soluciones de integración continua y despliegue continuó. Afinidad cercana al desarrollo front-end/back-end y aseguramiento de la calidad.
+<h1 align="center">¡Hola! Soy Jhoan Dorado 👋</h1>
 
-#### Aspectos de mi 
+<p align="center">
+  <b>DevOps Engineer | Cloud Architect | Creador de contenido</b>
+</p>
 
-```bash
-Parce, creativo, artista, polímata, millonario, playboy y color centavo
-```
+<p align="center">
+  Soy ingeniero en sistemas con +5 en TI y aquí se habla del mundo DevOps, Cloud y automatizaciones sin tanto texto.
+</p>
 
-```git
-Systems Engineer |  DevOps & CI/CD Specialist | Cloud Engineer (AWS, Azure, GCP) | AWS CDK | Terraform |
-Front & Back Developer | Spring Boot | Angular | React | Katalon | Playwright | QA Automation Engineer |
-```
-
-#### Contacto
-<p>
-  <a href="https://www.linkedin.com/in/jhoandoradosanchez" target="_blank" style="text-decoration: none; color: #0A66C2; display: flex; align-items: center;">
-    <img 
-      src="https://cdn-icons-png.flaticon.com/512/174/174857.png" 
-      alt="LinkedIn" 
-      width="24" 
-      style="margin-right: 8px;"
-    >
+<p align="center">
+  <a href="https://www.youtube.com/@codeparce" target="_blank">
+    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
+  </a>
+  <a href="https://www.tiktok.com/@codeparce" target="_blank">
+    <img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" />
+  </a>
+  <a href="https://www.instagram.com/codeparce/" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+  <a href="https://www.linkedin.com/in/jhoandoradosanchez" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
 </p>
 
+## 📹 Últimos videos en mi [canal de YouTube](https://www.youtube.com/@codeparce?sub_confirmation=1)
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=300&size=12&duration=6000&pause=8000&color=F7F7F7&repeat=false&random=true&width=435&lines=.+.+.+quiten+lo+de+millonario+y+playboy)](https://git.io/typing-svg)
+<a href="https://youtu.be/zMcAeM5J6yA" target="_blank">
+  <img width="30%" src="https://img.youtube.com/vi/zMcAeM5J6yA/mqdefault.jpg" alt="Inyección de Secretos en Azure | Key Vault + VNet + RBAC paso a paso" />
+</a>
+<a href="https://youtu.be/luxDG4ewKbM" target="_blank">
+  <img width="30%" src="https://img.youtube.com/vi/luxDG4ewKbM/mqdefault.jpg" alt="GitHub Self-Hosted Runners desde CERO | Linux, Docker y Kubernetes | DevOps CI/CD" />
+</a>
+<a href="https://youtu.be/-RilDakQGJ0" target="_blank">
+  <img width="30%" src="https://img.youtube.com/vi/-RilDakQGJ0/mqdefault.jpg" alt="Crea un Cluster Kubernetes Completo | K3d + Helm + Prometheus + Freelens" />
+</a>
