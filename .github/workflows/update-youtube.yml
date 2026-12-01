@@ -1,0 +1,42 @@
+name: Update YouTube videos
+
+on:
+  schedule:
+    # 6:00 PM Colombia (UTC-5), días 1 y 15 de cada mes (~cada 2 semanas)
+    - cron: "0 23 1,15 * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-youtube-readme
+  cancel-in-progress: true
+
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Update README with latest YouTube videos
+        run: python scripts/update_youtube_readme.py
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git diff --quiet && git diff --staged --quiet || git commit -m "chore: update latest YouTube videos"
+          git push
