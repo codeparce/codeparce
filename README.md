@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="CodeParce banner" width="100%"  />
+  <img src="assets/banner.webp" alt="CodeParce banner" width="100%"  />
 </p>
 
 
