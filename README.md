@@ -8,7 +8,7 @@
 <h4 align="center">DevOps Engineer | Cloud Architect | Creador de contenido</h4>
 
 <p align="center">
-  Soy ingeniero en sistemas con +5 en TI y aquí se habla del mundo DevOps, Cloud y automatizaciones sin tanto texto.
+ Soy Ingeniero en Sistemas con una larga trayectoria en TI hablando del mundo DevOps, Cloud y automatizaciones sin tanto texto. ッ
 </p>
 
 <p align="center">
